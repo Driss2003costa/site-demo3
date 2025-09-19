@@ -1,0 +1,162 @@
+@font-face {
+    font-family: BADABB_;
+    src: url('/font/BADABB__.TTF');
+}
+@font-face {
+    font-family: batmfa_;
+    src: url('/font/batmfa__.ttf');
+}
+
+/* Global */
+body {
+    font-family: batmfa_;
+    margin: 0;
+    background-color: rgb(39, 111, 170);
+}
+
+article{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: large;
+    color: whitesmoke;
+
+}
+.right{
+    margin-left: 450px;
+}
+.anime{
+    text-align: left;
+    float: right;
+    margin-left: 50%;
+
+}
+.oldgeneration{
+    margin-right: 50%;
+
+}
+.navbar li{
+    display: inline-block;
+
+}
+.nav{
+    background-color: rgb(255, 255, 163);
+    font-size: x-large;
+}
+
+.oldschool{
+    float: right;
+    margin-right: 400px;
+}
+
+.navbar{
+    text-align: center;
+}
+
+.table{
+    border-collapse: collapse;
+}
+
+tr:nth-child(6) img{
+    text-align: center;
+    padding: 10px;
+    
+
+}
+
+tr:nth-child(7) div{
+    margin-top: 70px;
+
+}
+tr:nth-child(8) img{
+    width: 500px;
+    height: 300px;
+    margin-top: 20px;
+
+}
+
+
+.navbar a {
+    float: left;
+    color: black;
+    height: 20px;
+    padding: 20px 68px;
+    text-decoration: none;
+    margin: 0;
+}
+
+.navbar a:hover {
+    background-color: rgb(88, 88, 14);
+}
+
+.navbar img {
+    height: 70px;
+    margin-top: -20px;
+}
+
+
+.titre, .first, th, h3 {
+    text-align: center;
+    color: aliceblue;
+}
+
+.subtitre {
+    font-family: BADABB_;
+    color: yellow;
+    font-size: 30px;
+}
+.gen{
+    text-align: left;
+}
+
+
+.batou {
+    width: 500px;
+    margin: 50px;
+    margin-top: -0px;
+}
+
+.batoufirst, .third, .endlogo{
+    float: right;
+}
+
+.third > img {
+    width: 200px;
+}
+
+
+.serie{
+    background-color: rgb(255, 255, 163);
+    padding: 30px;
+    margin: 0;
+    text-align: center;
+    align-items: center;
+}
+
+.chapitre div{
+    text-align: center;
+    background-color: lemonchiffon;
+    padding: 10px;
+    margin-top: 20px;
+
+}
+
+.batou6{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0px;
+
+}
+.batou7{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.animetext{
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 1%;
+}
+
+.dark{
+    background-color: black;
+    height: 200px;
+}
